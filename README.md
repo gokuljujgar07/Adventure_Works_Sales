@@ -58,7 +58,8 @@ Created a centralized **Measure Table** with the following DAX measures:
 - Profit_Margin
 - Profit_Margin_%
 - Return_Rate_%
-
+  
+![Schema](https://github.com/user-attachments/assets/54dd4065-5043-479a-9b53-860e29be1a11)
 
 ## 🚀 Key Features
 
@@ -73,7 +74,7 @@ Created a centralized **Measure Table** with the following DAX measures:
 
 ---
 
-![Screenshot_1](https://github.com/user-attachments/assets/16599c54-a427-40e5-8fec-c383a3677639)
+
 
 
 ---
@@ -99,7 +100,7 @@ Created a centralized **Measure Table** with the following DAX measures:
 - 🌍 **Top Region:** Europe
 - 🚲 **Top Product:** Mountain-200 Black, 46
 
- 
+ ![Screenshot_1](https://github.com/user-attachments/assets/16599c54-a427-40e5-8fec-c383a3677639)
 
 
 ## 🔍 Top Insights 
@@ -124,13 +125,15 @@ Created a centralized **Measure Table** with the following DAX measures:
    - Sales and revenue were higher at the beginning and end of each year, showing good times for promotions or sales events.
 ---
 
-![Screenshot_2](https://github.com/user-attachments/assets/3df68078-f9db-405d-b2d4-d82b2ac7b4c7)
 
  --- 
 
 ## 📚 Data Story
 
 Adventure Works is a company that sells bicycles, clothes, and accessories in places like Europe, North America, and the Pacific. To understand how the business is doing, they collected sales data from the last three years. This project puts all the data together and adds extra details like customer age, income, and product types. The dashboard helps answer simple questions like: Where are we selling the most? Which products are popular? Who are our main customers? Are we making good profit? With easy charts and numbers, the report helps the company make better decisions and grow their business.
+
+
+![Screenshot_2](https://github.com/user-attachments/assets/3df68078-f9db-405d-b2d4-d82b2ac7b4c7)
 
 ---
 
